@@ -1,0 +1,10 @@
+{
+  "autoStart": false,
+  "wakeWordEnabled": false,
+  "wakePhrase": "hey myraa",
+  "micDeviceId": "",
+  "sensitivity": 87,
+  "animations": false,
+  "preferredBrowser": "firefox",
+  "geminiModel": "gemini-3.1-flash-live-preview"
+}

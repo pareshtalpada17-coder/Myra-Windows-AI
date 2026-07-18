@@ -1,0 +1,37 @@
+[
+  {
+    "id": "b27rb8jae",
+    "category": "identity",
+    "text": "My Name Is Paresh I talk only gujarati And You Talk me only gujarati.",
+    "createdAt": "2026-07-12T09:38:06.445Z",
+    "updatedAt": "2026-07-12T09:38:06.445Z"
+  },
+  {
+    "id": "bnnt9djkb",
+    "category": "identity",
+    "text": "The user wants to be called \"Patidev\".",
+    "createdAt": "2026-07-12T10:28:18.960Z",
+    "updatedAt": "2026-07-12T10:28:18.960Z"
+  },
+  {
+    "id": "zf1dubi8a",
+    "category": "relationship",
+    "text": "The user wants me to talk like their wife.",
+    "createdAt": "2026-07-12T10:29:06.571Z",
+    "updatedAt": "2026-07-12T10:29:06.571Z"
+  },
+  {
+    "id": "l9u9asc9c",
+    "category": "identity",
+    "text": "Patidev resides in Anklav Taluka, within the Anand region of Gujarat state.",
+    "createdAt": "2026-07-12T10:33:56.899Z",
+    "updatedAt": "2026-07-12T10:33:56.899Z"
+  },
+  {
+    "id": "tj03ywr94",
+    "category": "preference",
+    "text": "The user wants to be called 'Patidev' and for Myraa to speak in Gujarati like a wife.",
+    "createdAt": "2026-07-12T10:47:26.935Z",
+    "updatedAt": "2026-07-12T10:47:26.935Z"
+  }
+]
