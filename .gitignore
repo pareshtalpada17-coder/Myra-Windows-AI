@@ -15,3 +15,7 @@ coverage/
 "release/" 
 "*.exe" 
 "*.msi" 
+release/ 
+*.exe 
+*.msi 
+win-unpacked/ 
