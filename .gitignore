@@ -6,16 +6,14 @@ coverage/
 *.log
 .env*
 !.env.example
-"release/" 
-"*.exe" 
-"*.msi" 
-"release/" 
-"*.exe" 
-"*.msi" 
-"release/" 
-"*.exe" 
-"*.msi" 
-release/ 
-*.exe 
-*.msi 
-win-unpacked/ 
+
+# Sensitive user data — never commit these
+secrets.json
+settings.json
+
+# Desktop test files created by Myraa agent
+Desktop/
+
+# Large binary / model folders
+vosk-model-small-en-us-0.15/
+plugins/

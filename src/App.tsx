@@ -1,6 +1,6 @@
 import { useState, useEffect, useRef } from "react";
 import { MyraaAudioSession, LiveState } from "./lib/audio";
-import { MyraaCoreVisualizer, MyraaEmotion } from "./components/MyraaCoreVisualizer";
+import { MyraaEmotion } from "./components/MyraaCoreVisualizer";
 import { 
   Power, 
   Volume2, 
@@ -494,17 +494,6 @@ export default function App() {
       {/* Decorative grid pattern background */}
       <div className="absolute inset-0 bg-[linear-gradient(rgba(255,255,255,0.012)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,0.012)_1px,transparent_1px)] bg-[size:32px_32px] pointer-events-none opacity-40" />
 
-      {/* FULL VIEWPORT HOLOGRAPHIC STAGE: Myraa materializes across the entire screen */}
-      <div className="absolute inset-0 z-0 pointer-events-none select-none">
-        <MyraaCoreVisualizer
-          session={sessionRef.current}
-          state={state}
-          themeColor={themeColor}
-          activeEmotion={activeEmotion}
-          characterState={characterState}
-        />
-      </div>
-
       {/* HEADER SECTION - Minimalist typography */}
       <header className="relative z-30 flex items-center justify-between w-full max-w-5xl mx-auto select-none">
         <div className="flex items-center gap-2">
@@ -573,59 +562,6 @@ export default function App() {
         
         {/* Space Spacer to avoid head area */}
         <div className="h-10 sm:h-20" />
-
-        {/* Cinematic dialogue layer overlay - Smooth, delicate text transitions with soft focus blur */}
-        <div id="cinematic-subtitles" className="w-full max-w-3xl flex flex-col items-center justify-center text-center px-6 relative z-25 mt-auto mb-6 pointer-events-none min-h-[6rem]">
-          <AnimatePresence mode="wait">
-            {(() => {
-              const textType = modelCaption 
-                ? "model" 
-                : userCaption 
-                  ? "user" 
-                  : "status";
-
-              const activeText = modelCaption 
-                ? modelCaption 
-                : userCaption 
-                  ? userCaption 
-                  : state === "listening" 
-                    ? "I am listening. Speak freely..." 
-                    : state === "connecting" 
-                      ? "Materializing presence links..." 
-                      : "Connect memory core to awaken my voice.";
-
-              return (
-                <motion.div
-                  key={textType}
-                  initial={{ opacity: 0, y: 15, filter: "blur(6px)" }}
-                  animate={{ opacity: 1, y: 0, filter: "blur(0px)" }}
-                  exit={{ opacity: 0, y: -15, filter: "blur(6px)" }}
-                  transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
-                  className="flex flex-col items-center justify-center w-full"
-                >
-                  {textType === "model" && (
-                    <h2 className="text-xl sm:text-2xl font-light text-white leading-relaxed tracking-wide font-display max-w-2xl drop-shadow-[0_2px_20px_rgba(0,0,0,0.9)]">
-                      {activeText}
-                    </h2>
-                  )}
-
-                  {textType === "user" && (
-                    <p className="text-cyan-300 font-mono text-sm sm:text-base tracking-wider flex items-center justify-center gap-2 drop-shadow-[0_1px_10px_rgba(0,0,0,0.85)] font-medium">
-                      <span className="w-1.5 h-1.5 rounded-full bg-cyan-400 animate-pulse" />
-                      <span>&ldquo;{activeText}&rdquo;</span>
-                    </p>
-                  )}
-
-                  {textType === "status" && (
-                    <span className="text-xs sm:text-sm uppercase tracking-[0.3em] font-medium text-white/30 font-sans tracking-widest drop-shadow-[0_1px_4px_rgba(0, 0, 0, 0.5)]">
-                      {activeText}
-                    </span>
-                  )}
-                </motion.div>
-              );
-            })()}
-          </AnimatePresence>
-        </div>
 
         {/* Interactive suggestions prompt guide */}
         <AnimatePresence>
